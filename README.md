@@ -1,0 +1,1 @@
+GeoPlant, the underlying dataset used by GeoLifeCLEF, provides environmental values already extracted at survey locations as CSV files. That is exactly what you need for logistic regression and random forest.
