@@ -1,2 +1,8 @@
 GeoPlantData/
 .venv/
+env_correlation.png
+ne_50m_admin_0_countries.geojson
+oof_both.png
+partial_dependence_both.png
+perm_importance_both.png
+.DS_Store
